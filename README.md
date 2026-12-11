@@ -103,7 +103,7 @@ My bilingual, terminal-inspired engineering portfolio, built with Angular and de
 ### `pedro@github:~$ cat ./contact`
 
 - 🌐 **Portfolio:** [phsouzaro.github.io/portfolio](https://phsouzaro.github.io/portfolio/)
-- 💼 **LinkedIn:** [Pedro Henrique Souza](https://www.linkedin.com/in/pedro-henrique-souza-6b257616b)
+- 💼 **LinkedIn:** [Pedro Henrique Souza](https://www.linkedin.com/in/psdev-souza/)
 - ✉️ **Email:** [phsouzaro@gmail.com](mailto:phsouzaro@gmail.com)
 
 ---
